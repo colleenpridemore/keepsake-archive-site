@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A growing archive of keepsakes, stories, and daily syntheses.">
+  <title>Keepsake Archive</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f5f1fb;
+      --muted: #c1b6d2;
+      --background: #17111f;
+      --panel: #21182d;
+      --line: #453653;
+      --accent: #9ad8ef;
+      --accent-soft: #d3f0fa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(100% - 2rem, 760px);
+      margin: 0 auto;
+      padding: 4.5rem 0 3rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 13ch;
+      margin-bottom: 1rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.7rem, 9vw, 4.7rem);
+      font-weight: 500;
+      letter-spacing: -0.045em;
+      line-height: 1.03;
+    }
+
+    .intro {
+      max-width: 54ch;
+      margin-bottom: 3rem;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .collection {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .entry {
+      display: block;
+      padding: 1.25rem 1.4rem;
+      border: 1px solid var(--line);
+      border-radius: 0.9rem;
+      background: var(--panel);
+      color: inherit;
+      text-decoration: none;
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+
+    .entry:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .entry:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .entry-title {
+      display: block;
+      margin-bottom: 0.2rem;
+      color: var(--accent-soft);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      line-height: 1.3;
+    }
+
+    .entry-note {
+      display: block;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .future {
+      margin: 2rem 0 0;
+      padding: 1rem 1.2rem;
+      border-left: 2px solid var(--accent);
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">A living collection</p>
+      <h1>Keepsake Archive</h1>
+      <p class="intro">Small things worth keeping: stories, images, and moments gathered along the way.</p>
+    </header>
+
+    <section aria-labelledby="collection-title">
+      <h2 id="collection-title">The collection</h2>
+      <div class="collection">
+        <a class="entry" href="GGC_Blue_Butterfly_Kpske.html">
+          <span class="entry-title">The Grateful Gremlin Coalition &amp; the Blue Butterfly</span>
+          <span class="entry-note">A badge, a story, and a covenant</span>
+        </a>
+        <a class="entry" href="At_Dawn_BGI_Keepsake.html">
+          <span class="entry-title">At Dawn - BGI Keepsake</span>
+          <span class="entry-note">A saved interactive keepsake</span>
+        </a>
+        <a class="entry" href="Weeping_Willow_2026.11.22.html">
+          <span class="entry-title">Weeping Willow</span>
+          <span class="entry-note">Saved November 22, 2026</span>
+        </a>
+        <a class="entry" href="Legacy_Breadcrumb_001.html">
+          <span class="entry-title">Legacy Breadcrumb 001</span>
+          <span class="entry-note">Two images from the archive</span>
+        </a>
+      </div>
+      <p class="future">Daily Synthesis videos and more legacy files will join the collection over time.</p>
+    </section>
+
+    <footer>
+      <p>Made to keep meaningful things within reach.</p>
+    </footer>
+  </main>
+</body>
+</html>
