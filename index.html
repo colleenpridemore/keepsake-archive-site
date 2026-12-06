@@ -148,6 +148,10 @@
     <section aria-labelledby="collection-title">
       <h2 id="collection-title">The collection</h2>
       <div class="collection">
+        <a class="entry" href="Daily_Synthesis.html">
+          <span class="entry-title">Daily Synthesis</span>
+          <span class="entry-note" id="synthesis-note">26 visual syntheses gathered from the stream</span>
+        </a>
         <a class="entry" href="GGC_Blue_Butterfly_Kpske.html">
           <span class="entry-title">The Grateful Gremlin Coalition &amp; the Blue Butterfly</span>
           <span class="entry-note">A badge, a story, and a covenant</span>
@@ -165,12 +169,26 @@
           <span class="entry-note">Two images from the archive</span>
         </a>
       </div>
-      <p class="future">Daily Synthesis videos and more legacy files will join the collection over time.</p>
+      <p class="future">More legacy files and daily syntheses will continue joining the collection over time.</p>
     </section>
 
     <footer>
       <p>Made to keep meaningful things within reach.</p>
     </footer>
   </main>
+
+  <script>
+    fetch("./data/daily-synthesis.json", { cache: "no-cache" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && typeof data.count === "number") {
+          const note = document.getElementById("synthesis-note");
+          if (note) {
+            note.textContent = `${data.count} visual syntheses gathered from the stream`;
+          }
+        }
+      })
+      .catch(() => {});
+  </script>
 </body>
 </html>
