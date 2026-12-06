@@ -1,8 +1,8 @@
 {
   "collection": "Legacy Daily Synthesis Archive",
   "attribution": "Via Gemini and Colleen Pridemore 2026.12.05",
-  "count": 26,
-  "total_size_mb": 94.33,
+  "count": 28,
+  "total_size_mb": 101.87,
   "videos": [
     {
       "date": "2026-10-20",
@@ -237,6 +237,24 @@
       "src": "./assets/videos/daily-synthesis/2026-12-05-daily-synthesis.mp4",
       "size_mb": 5.43,
       "sha256_short": "30b42f1758a5"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "07:31:01",
+      "title": "Daily Synthesis \u2014 2026.12.06",
+      "filename": "2026-12-06-daily-synthesis-01.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-06-daily-synthesis-01.mp4",
+      "size_mb": 2.59,
+      "sha256_short": "618857fb0312"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "07:35:20",
+      "title": "Daily Synthesis \u2014 2026.12.06",
+      "filename": "2026-12-06-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-06-daily-synthesis.mp4",
+      "size_mb": 4.95,
+      "sha256_short": "d8ca1aac70a7"
     }
   ]
 }
