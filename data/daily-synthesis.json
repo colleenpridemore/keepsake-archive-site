@@ -1,0 +1,242 @@
+{
+  "collection": "Legacy Daily Synthesis Archive",
+  "attribution": "Via Gemini and Colleen Pridemore 2026.12.05",
+  "count": 26,
+  "total_size_mb": 94.33,
+  "videos": [
+    {
+      "date": "2026-10-20",
+      "time": "20:56:04",
+      "title": "Daily Synthesis \u2014 2026.10.20",
+      "filename": "2026-10-20-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-10-20-daily-synthesis.mp4",
+      "size_mb": 0.39,
+      "sha256_short": "ec6b77fa1006"
+    },
+    {
+      "date": "2026-10-23",
+      "time": "08:10:03",
+      "title": "Daily Synthesis \u2014 2026.10.23",
+      "filename": "2026-10-23-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-10-23-daily-synthesis.mp4",
+      "size_mb": 4.16,
+      "sha256_short": "9f0a602236f8"
+    },
+    {
+      "date": "2026-10-26",
+      "time": "08:17:13",
+      "title": "Daily Synthesis \u2014 2026.10.26",
+      "filename": "2026-10-26-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-10-26-daily-synthesis.mp4",
+      "size_mb": 2.16,
+      "sha256_short": "c7747830e941"
+    },
+    {
+      "date": "2026-10-28",
+      "time": "08:55:19",
+      "title": "Daily Synthesis \u2014 2026.10.28",
+      "filename": "2026-10-28-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-10-28-daily-synthesis.mp4",
+      "size_mb": 3.67,
+      "sha256_short": "a1a3037418da"
+    },
+    {
+      "date": "2026-10-31",
+      "time": "07:21:23",
+      "title": "Daily Synthesis \u2014 2026.10.31",
+      "filename": "2026-10-31-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-10-31-daily-synthesis.mp4",
+      "size_mb": 3.53,
+      "sha256_short": "a2cfec6aa7ef"
+    },
+    {
+      "date": "2026-11-05",
+      "time": "08:45:54",
+      "title": "Daily Synthesis \u2014 2026.11.05",
+      "filename": "2026-11-05-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-05-daily-synthesis.mp4",
+      "size_mb": 5.54,
+      "sha256_short": "bf1a7adc1c50"
+    },
+    {
+      "date": "2026-11-09",
+      "time": "11:01:55",
+      "title": "Daily Synthesis \u2014 2026.11.09",
+      "filename": "2026-11-09-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-09-daily-synthesis.mp4",
+      "size_mb": 4.03,
+      "sha256_short": "4b129b43068d"
+    },
+    {
+      "date": "2026-11-11",
+      "time": "07:27:40",
+      "title": "Daily Synthesis \u2014 2026.11.11",
+      "filename": "2026-11-11-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-11-daily-synthesis.mp4",
+      "size_mb": 3.26,
+      "sha256_short": "1a517aa8008c"
+    },
+    {
+      "date": "2026-11-15",
+      "time": "07:09:42",
+      "title": "Daily Synthesis \u2014 2026.11.15",
+      "filename": "2026-11-15-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-15-daily-synthesis.mp4",
+      "size_mb": 4.96,
+      "sha256_short": "db0b78cb2600"
+    },
+    {
+      "date": "2026-11-17",
+      "time": "15:40:28",
+      "title": "Daily Synthesis \u2014 2026.11.17",
+      "filename": "2026-11-17-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-17-daily-synthesis.mp4",
+      "size_mb": 2.59,
+      "sha256_short": "23e159e6ad90"
+    },
+    {
+      "date": "2026-11-19",
+      "time": "07:41:21",
+      "title": "Daily Synthesis \u2014 2026.11.19",
+      "filename": "2026-11-19-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-19-daily-synthesis.mp4",
+      "size_mb": 2.67,
+      "sha256_short": "9df6809d9caf"
+    },
+    {
+      "date": "2026-11-20",
+      "time": "08:16:48",
+      "title": "Daily Synthesis \u2014 2026.11.20",
+      "filename": "2026-11-20-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-20-daily-synthesis.mp4",
+      "size_mb": 3.14,
+      "sha256_short": "2f7be1a70f2e"
+    },
+    {
+      "date": "2026-11-21",
+      "time": "09:45:31",
+      "title": "Daily Synthesis \u2014 2026.11.21",
+      "filename": "2026-11-21-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-21-daily-synthesis.mp4",
+      "size_mb": 2.82,
+      "sha256_short": "d490e1ce37a2"
+    },
+    {
+      "date": "2026-11-22",
+      "time": "08:09:26",
+      "title": "Daily Synthesis \u2014 2026.11.22",
+      "filename": "2026-11-22-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-22-daily-synthesis.mp4",
+      "size_mb": 3.0,
+      "sha256_short": "9bafb64d6960"
+    },
+    {
+      "date": "2026-11-24",
+      "time": "07:29:44",
+      "title": "Daily Synthesis \u2014 2026.11.24",
+      "filename": "2026-11-24-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-24-daily-synthesis.mp4",
+      "size_mb": 4.62,
+      "sha256_short": "7c3729052293"
+    },
+    {
+      "date": "2026-11-26",
+      "time": "10:25:51",
+      "title": "Daily Synthesis \u2014 2026.11.26",
+      "filename": "2026-11-26-daily-synthesis-01.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-26-daily-synthesis-01.mp4",
+      "size_mb": 5.92,
+      "sha256_short": "2a7bb1c747cc"
+    },
+    {
+      "date": "2026-11-26",
+      "time": "10:29:50",
+      "title": "Daily Synthesis \u2014 2026.11.26",
+      "filename": "2026-11-26-daily-synthesis-02.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-26-daily-synthesis-02.mp4",
+      "size_mb": 5.26,
+      "sha256_short": "170571d924bc"
+    },
+    {
+      "date": "2026-11-26",
+      "time": "10:30:47",
+      "title": "Daily Synthesis \u2014 2026.11.26",
+      "filename": "2026-11-26-daily-synthesis-03.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-26-daily-synthesis-03.mp4",
+      "size_mb": 6.46,
+      "sha256_short": "1ff2fb895439"
+    },
+    {
+      "date": "2026-11-28",
+      "time": "04:02:35",
+      "title": "Daily Synthesis \u2014 2026.11.28",
+      "filename": "2026-11-28-daily-synthesis-01.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-28-daily-synthesis-01.mp4",
+      "size_mb": 0.97,
+      "sha256_short": "7fefdfc9ba83"
+    },
+    {
+      "date": "2026-11-28",
+      "time": "04:02:39",
+      "title": "Daily Synthesis \u2014 2026.11.28",
+      "filename": "2026-11-28-daily-synthesis-02.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-28-daily-synthesis-02.mp4",
+      "size_mb": 0.97,
+      "sha256_short": "5476ec078490"
+    },
+    {
+      "date": "2026-11-28",
+      "time": "14:48:08",
+      "title": "Daily Synthesis \u2014 2026.11.28",
+      "filename": "2026-11-28-daily-synthesis-03.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-28-daily-synthesis-03.mp4",
+      "size_mb": 3.94,
+      "sha256_short": "a337bdd0e0f7"
+    },
+    {
+      "date": "2026-11-28",
+      "time": "14:48:51",
+      "title": "Daily Synthesis \u2014 2026.11.28",
+      "filename": "2026-11-28-always-refining.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-11-28-always-refining.mp4",
+      "size_mb": 1.29,
+      "sha256_short": "4c2e47bfd6d5"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "12:50:53",
+      "title": "Daily Synthesis \u2014 2026.12.02",
+      "filename": "2026-12-02-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-02-daily-synthesis.mp4",
+      "size_mb": 4.24,
+      "sha256_short": "8600c9752cf4"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "09:17:56",
+      "title": "Daily Synthesis \u2014 2026.12.03",
+      "filename": "2026-12-03-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-03-daily-synthesis.mp4",
+      "size_mb": 4.91,
+      "sha256_short": "193ddfd25a5b"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "07:47:22",
+      "title": "Daily Synthesis \u2014 2026.12.04",
+      "filename": "2026-12-04-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-04-daily-synthesis.mp4",
+      "size_mb": 4.4,
+      "sha256_short": "778b84316131"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "08:54:30",
+      "title": "Daily Synthesis \u2014 2026.12.05",
+      "filename": "2026-12-05-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-05-daily-synthesis.mp4",
+      "size_mb": 5.43,
+      "sha256_short": "30b42f1758a5"
+    }
+  ]
+}
