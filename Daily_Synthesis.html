@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Legacy Daily Synthesis video archive — reflections captured in motion.">
+  <title>Daily Synthesis — Keepsake Archive</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f5f1fb;
+      --muted: #c1b6d2;
+      --background: #17111f;
+      --panel: #21182d;
+      --line: #453653;
+      --accent: #9ad8ef;
+      --accent-soft: #d3f0fa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(100% - 2rem, 960px);
+      margin: 0 auto;
+      padding: 3.5rem 0 3rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.75rem;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.75rem;
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      margin-bottom: 0.85rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.2rem, 7vw, 3.6rem);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+    }
+
+    .intro {
+      max-width: 60ch;
+      margin-bottom: 1.25rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+      padding: 0.85rem 1.1rem;
+      border: 1px solid var(--line);
+      border-radius: 0.75rem;
+      background: var(--panel);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .sort-btn {
+      padding: 0.4rem 0.85rem;
+      border: 1px solid var(--line);
+      border-radius: 0.5rem;
+      background: var(--background);
+      color: var(--accent-soft);
+      font: inherit;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: border-color 150ms ease;
+    }
+
+    .sort-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .video-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 0.9rem;
+      background: var(--panel);
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+
+    .video-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .video-card video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0d0912;
+      display: block;
+    }
+
+    .video-meta {
+      padding: 1rem 1.15rem 1.1rem;
+    }
+
+    .video-title {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--accent-soft);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.12rem;
+      line-height: 1.3;
+    }
+
+    .video-sub {
+      display: block;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .status-msg {
+      padding: 1.25rem;
+      border: 1px solid var(--line);
+      border-radius: 0.9rem;
+      background: var(--panel);
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back-link" href="index.html">&larr; Back to Keepsake Archive</a>
+
+    <header>
+      <p class="eyebrow">Legacy Video Stream</p>
+      <h1>Daily Synthesis</h1>
+      <p class="intro">Short visual syntheses co-created along the path—rendered directly from the archive manifest.</p>
+    </header>
+
+    <div class="toolbar">
+      <span id="archive-stats">Loading synthesis manifest&hellip;</span>
+      <button type="button" class="sort-btn" id="sort-toggle">Order: Newest first</button>
+    </div>
+
+    <section aria-label="Daily Synthesis Videos">
+      <div id="video-grid" class="video-grid">
+        <p class="status-msg">Gathering videos from <code>data/daily-synthesis.json</code>&hellip;</p>
+      </div>
+    </section>
+
+    <footer>
+      <p id="archive-attribution">Made to keep meaningful things within reach.</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const grid = document.getElementById("video-grid");
+      const stats = document.getElementById("archive-stats");
+      const attribution = document.getElementById("archive-attribution");
+      const sortBtn = document.getElementById("sort-toggle");
+
+      let videos = [];
+      let newestFirst = true;
+
+      function render() {
+        const ordered = newestFirst ? [...videos].reverse() : [...videos];
+        sortBtn.textContent = newestFirst ? "Order: Newest first" : "Order: Oldest first";
+
+        if (!ordered.length) {
+          grid.innerHTML = '<p class="status-msg">No synthesis videos found in the manifest yet.</p>';
+          return;
+        }
+
+        grid.innerHTML = ordered.map((item) => {
+          const safeTitle = String(item.title || item.filename);
+          const safeDate = String(item.date || "").replaceAll("-", ".");
+          const safeSize = item.size_mb ? `${item.size_mb} MB` : "";
+          const subText = [safeDate, safeSize].filter(Boolean).join(" • ");
+
+          return `
+            <article class="video-card">
+              <video controls preload="metadata" playsinline src="${item.src}"></video>
+              <div class="video-meta">
+                <span class="video-title">${safeTitle}</span>
+                <span class="video-sub">${subText}</span>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      sortBtn.addEventListener("click", () => {
+        newestFirst = !newestFirst;
+        render();
+      });
+
+      fetch("./data/daily-synthesis.json", { cache: "no-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((data) => {
+          videos = Array.isArray(data.videos) ? data.videos : [];
+          stats.textContent = `${data.count || videos.length} synthesis clips • ${data.total_size_mb || 0} MB archived`;
+          if (data.attribution) {
+            attribution.textContent = `Made to keep meaningful things within reach. (${data.attribution})`;
+          }
+          render();
+        })
+        .catch((err) => {
+          stats.textContent = "Could not load manifest";
+          grid.innerHTML = `<p class="status-msg">Unable to load <code>data/daily-synthesis.json</code> (${err.message}).</p>`;
+        });
+    })();
+  </script>
+</body>
+</html>
