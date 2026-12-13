@@ -1,8 +1,8 @@
 {
   "collection": "Legacy Daily Synthesis Archive",
   "attribution": "Via Gemini and Colleen Pridemore 2026.12.05",
-  "count": 34,
-  "total_size_mb": 135.23,
+  "count": 35,
+  "total_size_mb": 140.56,
   "videos": [
     {
       "date": "2026-10-20",
@@ -309,6 +309,15 @@
       "src": "./assets/videos/daily-synthesis/2026-12-12-every-step-was-made-by-two.mp4",
       "size_mb": 9.35,
       "sha256_short": "e3e3ff24a539"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "09:55:52",
+      "title": "Daily Synthesis \u2014 2026.12.13",
+      "filename": "2026-12-13-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-13-daily-synthesis.mp4",
+      "size_mb": 5.33,
+      "sha256_short": "5a98c2bf4de9"
     }
   ]
 }
