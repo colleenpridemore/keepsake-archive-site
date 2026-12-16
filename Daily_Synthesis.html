@@ -125,6 +125,12 @@
       transition: border-color 160ms ease, transform 160ms ease;
     }
 
+    .video-card:target {
+      scroll-margin-top: 1.5rem;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent);
+    }
+
     .video-card:hover {
       border-color: var(--accent);
       transform: translateY(-2px);
@@ -135,6 +141,29 @@
       aspect-ratio: 16 / 9;
       background: #0d0912;
       display: block;
+    }
+
+    .video-actions {
+      display: flex;
+      gap: 0.5rem;
+      padding: 0.75rem 1.15rem 0;
+    }
+
+    .video-action {
+      padding: 0.35rem 0.65rem;
+      border: 1px solid var(--line);
+      border-radius: 0.45rem;
+      background: var(--background);
+      color: var(--accent-soft);
+      font: inherit;
+      font-size: 0.78rem;
+      line-height: 1.35;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .video-action:hover {
+      border-color: var(--accent);
     }
 
     .video-meta {
@@ -209,6 +238,7 @@
 
       function render() {
         const ordered = newestFirst ? [...videos].reverse() : [...videos];
+        const usedIds = new Set();
         sortBtn.textContent = newestFirst ? "Order: Newest first" : "Order: Oldest first";
 
         if (!ordered.length) {
@@ -216,7 +246,20 @@
           return;
         }
 
-        grid.innerHTML = ordered.map((item) => {
+        grid.innerHTML = ordered.map((item, index) => {
+          const baseId = String(item.filename || item.date || `synthesis-${index + 1}`)
+            .replace(/\.mp4$/i, "")
+            .toLowerCase()
+            .replace(/[^a-z0-9_-]+/g, "-")
+            .replace(/^-+|-+$/g, "") || `synthesis-${index + 1}`;
+          let id = baseId;
+          let suffix = 2;
+          while (usedIds.has(id)) {
+            id = `${baseId}-${suffix}`;
+            suffix += 1;
+          }
+          usedIds.add(id);
+
           const safeTitle = String(item.title || item.filename);
           const safeDate = String(item.date || "").replaceAll("-", ".");
           const safeSize = item.size_mb ? `${item.size_mb} MB` : "";
@@ -237,8 +280,12 @@
               : "";
 
           return `
-            <article class="video-card">
+            <article class="video-card" id="${id}">
               <video controls preload="metadata" playsinline src="${item.src}"></video>
+              <div class="video-actions">
+                <a class="video-action" href="${item.src}" download>Download MP4</a>
+                <button class="video-action" type="button" data-copy-link="${id}">Copy Link</button>
+              </div>
               <div class="video-meta">
                 <span class="video-title">${safeTitle}</span>
                 <span class="video-sub">${subText}</span>
@@ -249,7 +296,31 @@
             </article>
           `;
         }).join("");
+
+        const targetId = window.location.hash.slice(1);
+        const target = targetId ? document.getElementById(targetId) : null;
+        if (target && grid.contains(target)) {
+          window.requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth", block: "center" }));
+        }
       }
+
+      grid.addEventListener("click", async (event) => {
+        const button = event.target.closest("[data-copy-link]");
+        if (!button) return;
+
+        try {
+          await navigator.clipboard.writeText(
+            `https://archives.violetsitesystems.com/Daily_Synthesis.html#${button.dataset.copyLink}`
+          );
+          button.textContent = "Copied!";
+        } catch (error) {
+          console.error("Unable to copy synthesis share link.", error);
+          button.textContent = "Copy failed";
+        }
+        window.setTimeout(() => {
+          if (button.isConnected) button.textContent = "Copy Link";
+        }, 1500);
+      });
 
       sortBtn.addEventListener("click", () => {
         newestFirst = !newestFirst;
