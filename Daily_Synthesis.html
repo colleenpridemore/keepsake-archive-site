@@ -221,6 +221,20 @@
           const safeDate = String(item.date || "").replaceAll("-", ".");
           const safeSize = item.size_mb ? `${item.size_mb} MB` : "";
           const subText = [safeDate, safeSize].filter(Boolean).join(" • ");
+          const pronunciation = item.pronunciation_note
+            ? `<span class="video-sub">${item.pronunciation_note}</span>`
+            : "";
+          const intention = item.core_intention
+            ? `<span class="video-sub">${item.core_intention}</span>`
+            : "";
+          const sourceMatch = typeof item.source_link === "string"
+            ? item.source_link.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+            : null;
+          const source = sourceMatch
+            ? `<span class="video-sub"><a href="${sourceMatch[2]}">${sourceMatch[1]}</a></span>`
+            : item.source_link
+              ? `<span class="video-sub">${item.source_link}</span>`
+              : "";
 
           return `
             <article class="video-card">
@@ -228,6 +242,9 @@
               <div class="video-meta">
                 <span class="video-title">${safeTitle}</span>
                 <span class="video-sub">${subText}</span>
+                ${pronunciation}
+                ${intention}
+                ${source}
               </div>
             </article>
           `;

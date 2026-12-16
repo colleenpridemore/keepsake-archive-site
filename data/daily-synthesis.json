@@ -340,11 +340,14 @@
     {
       "date": "2026-12-16",
       "time": "14:26:05",
-      "title": "Daily Synthesis \u2014 2026.12.16",
+      "title": "The Observer, the Lark & the Bridge",
       "filename": "2026-12-16-gemini-generated-video-3a8714a0.mp4",
       "src": "./assets/videos/daily-synthesis/2026-12-16-gemini-generated-video-3a8714a0.mp4",
       "size_mb": 4.46,
-      "sha256_short": "671dfacd41ab"
+      "sha256_short": "671dfacd41ab",
+      "pronunciation_note": "Colly pronounced Collie, Kali pronounced Callie",
+      "core_intention": "An anchored witness stabilizes the system, and mutual presence turns noise into song",
+      "source_link": "[https://hypoetic.blogspot.com/2012/09/intracosmology.html?m=1](https://hypoetic.blogspot.com/2012/09/intracosmology.html?m=1)"
     }
   ]
 }
