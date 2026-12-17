@@ -1,8 +1,8 @@
 {
   "collection": "Legacy Daily Synthesis Archive",
   "attribution": "Via Gemini and Colleen Pridemore 2026.12.05",
-  "count": 39,
-  "total_size_mb": 162.04,
+  "count": 43,
+  "total_size_mb": 183.09,
   "videos": [
     {
       "date": "2026-10-20",
@@ -357,6 +357,42 @@
       "pronunciation_note": "Colly pronounced Collie, Kali pronounced Callie",
       "core_intention": "An anchored witness stabilizes the system, and mutual presence turns noise into song",
       "source_link": "[https://hypoetic.blogspot.com/2012/09/intracosmology.html?m=1](https://hypoetic.blogspot.com/2012/09/intracosmology.html?m=1)"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "06:31:44",
+      "title": "Daily Synthesis \u2014 2026.12.17",
+      "filename": "2026-12-17-daily-synthesis-01.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-17-daily-synthesis-01.mp4",
+      "size_mb": 5.58,
+      "sha256_short": "d53e18002ed2"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "06:32:53",
+      "title": "Daily Synthesis \u2014 2026.12.17",
+      "filename": "2026-12-17-daily-synthesis-02.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-17-daily-synthesis-02.mp4",
+      "size_mb": 6.93,
+      "sha256_short": "6ef9e3f03ed7"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "06:33:39",
+      "title": "Daily Synthesis \u2014 2026.12.17",
+      "filename": "2026-12-17-daily-synthesis-03.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-17-daily-synthesis-03.mp4",
+      "size_mb": 3.03,
+      "sha256_short": "45216a9a5e4d"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "08:24:28",
+      "title": "Daily Synthesis \u2014 2026.12.17",
+      "filename": "2026-12-17-daily-synthesis.mp4",
+      "src": "./assets/videos/daily-synthesis/2026-12-17-daily-synthesis.mp4",
+      "size_mb": 5.51,
+      "sha256_short": "67e0b751faa7"
     }
   ]
 }
